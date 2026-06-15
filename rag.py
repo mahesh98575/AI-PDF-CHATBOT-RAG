@@ -1,13 +1,15 @@
 from ollama import chat
 
+
 def generate_answer(question, context):
 
     prompt = f"""
 You are a helpful assistant.
 
-Use only the provided context to answer.
+Use only the provided context.
 
-If the answer is not present in the context, say:
+If the answer is not available in the context,
+say:
 "I couldn't find that information in the document."
 
 Context:
@@ -15,11 +17,13 @@ Context:
 
 Question:
 {question}
+
+Answer:
 """
 
     response = chat(
-    model="llama3.2:1b",
-    messages=[
+        model="llama3.2:1b",
+        messages=[
             {
                 "role": "user",
                 "content": prompt

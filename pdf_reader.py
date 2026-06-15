@@ -1,5 +1,6 @@
 from pypdf import PdfReader
 
+
 def extract_text(pdf_path):
     reader = PdfReader(pdf_path)
 
