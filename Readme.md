@@ -2,20 +2,24 @@
 
 A Retrieval-Augmented Generation (RAG) based PDF chatbot built using:
 
-- Python
+- FastAPI
+- Streamlit
+- Ollama
 - FAISS
 - Sentence Transformers
-- Ollama
-- Llama 3.2
-- FastAPI
 
 ## Features
 
-- PDF Upload
+- Upload PDFs
 - Semantic Search
-- Vector Embeddings
 - Local LLM using Ollama
 - Question Answering
+- FastAPI Backend
+- Streamlit Frontend
+
+## Tech Stack
+
+Python, FAISS, Ollama, FastAPI, Streamlit
 
 ## Run
 
@@ -23,4 +27,6 @@ pip install -r requirements.txt
 
 python build_db.py
 
-python main.py
+python -m uvicorn app:app --reload
+
+streamlit run streamlit_app.py
